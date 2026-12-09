@@ -11,7 +11,7 @@ open a page in a browser to check it.
 - `index.html` — landing page. Self-contained `<style>` block; the phone mockups are
   hand-built HTML, not screenshots.
 - `privacy.html`, `terms.html` — the legal pages. They share `leaf.css`.
-- `pa.js` — PostHog snippet loaded by every page (disclosed in Privacy Policy §11).
+- `pa.js` — PostHog snippet loaded by every page (disclosed in Privacy Policy §9).
 
 ## Rules
 
