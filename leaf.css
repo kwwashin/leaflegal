@@ -75,3 +75,9 @@ a{color:var(--amber);text-underline-offset:2px;}
 .model{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 15px;margin:10px 0;font-size:15px;}
 .model .mh{font-weight:700;color:var(--amber);}
 .crosslink{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--stone);}
+.doc .tablewrap{overflow-x:auto;margin:6px 0 14px;}
+.doc table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5;background:var(--card);border:1px solid var(--line);}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line);}
+.doc th{font-weight:700;color:var(--amber);font-size:13px;}
+.doc tbody tr:last-child td{border-bottom:none;}
+.doc .ja{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);}
